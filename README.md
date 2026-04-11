@@ -100,7 +100,7 @@ I focus on writing **clean, maintainable code** and building systems that scale 
 ## 📫 Connect With Me
 
 * 📧 Email: **[nikhilanande58@gmail.com](mailto:nikhilanande58@gmail.com)**
-* 💼 LinkedIn: https://linkedin.com/in/nikhik3112
+* 💼 LinkedIn: [https://linkedin.com/in/nikhik3112](https://www.linkedin.com/in/nikhil-anande-552197101/)
 * 🌐 Portfolio: https://nikhil3112.github.io/nikhil-portfolio/
 
 ---
