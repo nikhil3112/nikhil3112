@@ -1,72 +1,108 @@
 # 👋 Hi, I'm Nikhil Anande
 
-🚀 **Senior Full Stack Developer** | HRMS • Payroll • SaaS • Enterprise Systems
-
-I am a **Senior Full Stack Developer with 7+ years of experience** building
-**enterprise-grade web applications** with a strong focus on
-**HRMS, Payroll, Accounting, LMS, and Recruitment platforms**.
-
-I specialize in designing scalable backend systems, RESTful APIs, and secure
-business workflows using modern web technologies.
+🚀 **Senior Full Stack Developer**
+💼 Building Scalable HRMS, Payroll & Enterprise Systems
 
 ---
 
-## 💼 Core Expertise
+## 💡 About Me
 
-- HRMS & Payroll Automation  
-- Salary Processing, Loan & Advance Modules  
-- Capital & Expense Accounting  
-- Learning Management Systems (LMS)  
-- Job & Employee Recruitment Portals  
-- RESTful APIs & Third-Party Integrations  
-- SaaS & Enterprise Application Development  
+I’m a **Senior Full Stack Developer with 7+ years of experience** designing and developing **scalable, enterprise-grade applications**.
+
+I specialize in:
+
+* ⚙️ Backend architecture & REST APIs
+* 🔐 Secure business workflows
+* 📊 High-performance systems for HRMS, Payroll & Accounting
+
+I focus on writing **clean, maintainable code** and building systems that scale efficiently.
+
+---
+
+## 🧠 Core Expertise
+
+* HRMS & Payroll Automation
+* Salary Processing (PF, ESIC, TDS)
+* Accounting Systems (Capital & Expense Tracking)
+* Learning Management Systems (LMS)
+* Recruitment & Job Portals
+* REST APIs & Third-party Integrations
+* SaaS & Enterprise Application Development
 
 ---
 
 ## 🛠 Tech Stack
 
-**Backend:** PHP, Laravel, CodeIgniter, Node.js, Python  
-**Frontend:** React, Angular, Vue, HTML5, CSS3, JavaScript  
-**Databases:** MySQL, PostgreSQL, SQL Server, MongoDB  
-**Cloud & DevOps:** AWS EC2, Azure, GitHub Actions, CI/CD  
-**APIs:** OpenAI API, Microsoft Graph, Google APIs, Zoom API  
-**Tools:** Git, GitHub, Postman, Swagger, Elasticsearch  
+**Backend:**
+`PHP` `Laravel` `CodeIgniter` `Node.js` `Python`
+
+**Frontend:**
+`React.js` `Angular` `Vue.js` `HTML5` `CSS3` `JavaScript`
+
+**Databases:**
+`MySQL` `PostgreSQL` `SQL Server (SSMS)` `MongoDB`
+
+**Cloud & DevOps:**
+`AWS EC2` `Azure` `GitHub Actions` `CI/CD`
+
+**APIs & Integrations:**
+`OpenAI API` `Microsoft Graph` `Google APIs` `Zoom API`
+
+**Tools:**
+`Git` `GitHub` `Postman` `Swagger` `Elasticsearch`
 
 ---
 
-## 📌 Highlighted Projects
+## 🚀 Featured Projects
 
-### 🏢 Enterprise HRMS & Payroll System
-- Employee lifecycle & attendance management  
-- Automated salary processing (PF, ESIC, TDS)  
-- Loan & advance management with EMI deduction  
-- Employee Self-Service Portal (ESS)  
+### 🏢 HRMS & Payroll System
+
+* Complete employee lifecycle management
+* Automated payroll with statutory compliance (PF, ESIC, TDS)
+* Loan & advance module with EMI automation
+* Employee Self-Service Portal (ESS)
+
+---
+
+### 📊 Sales Dashboard & Invoice Automation
+
+* Role-based dashboard using **Node.js + React + SSMS**
+* Sales Order workflow with approval system
+* Automated **Invoice & e-Way Bill generation via API**
+* WhatsApp integration for real-time lot sharing
+
+---
 
 ### 🎓 Learning Management System (LMS)
-- Course & content management  
-- Progress tracking & assessments  
-- Certificate generation  
+
+* Course & content management
+* Progress tracking & assessments
+* Certificate generation
+
+---
 
 ### 💼 Job & Recruitment Portal
-- Job posting & candidate management  
-- Resume uploads & hiring workflows  
-- Admin & employer dashboards  
+
+* Job posting & candidate management
+* Resume parsing & hiring workflows
+* Admin & employer dashboards
 
 ---
 
 ## 🌱 Currently Working On
-- HRMS & Payroll automation platforms  
-- OpenAI-powered workflow automation  
-- Scalable SaaS applications  
+
+* 🤖 OpenAI-powered workflow automation
+* 🏢 HRMS & Payroll advanced modules
+* ⚡ Scalable SaaS platforms
 
 ---
 
 ## 📫 Connect With Me
 
-- 📧 Email: nikhilanande58@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/nikhik3112  
-- 🌐 Portfolio: https://nikhil3112.github.io/nikhil-portfolio/  
+* 📧 Email: **[nikhilanande58@gmail.com](mailto:nikhilanande58@gmail.com)**
+* 💼 LinkedIn: https://linkedin.com/in/nikhik3112
+* 🌐 Portfolio: https://nikhil3112.github.io/nikhil-portfolio/
 
 ---
 
-⭐ *Feel free to explore my repositories and connect with me!*
+⭐ *Always open to collaboration, freelance opportunities, and building impactful products!*
