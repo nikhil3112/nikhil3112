@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nikhil Anande
 
-## Senior Full Stack Developer | PHP/Laravel | Node.js | React.js | SaaS | AI & Automation
+## AI Full Stack Developer | PHP/Laravel | Node.js | React.js | SaaS | AI & Automation
 
 Building production-ready SaaS, enterprise applications, REST APIs, business automation workflows, and AI-enabled software solutions.
 
