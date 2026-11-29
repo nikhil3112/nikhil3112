@@ -8,7 +8,7 @@ Building production-ready SaaS, enterprise applications, REST APIs, business aut
 
 ## 💡 About Me
 
-I'm a **Senior Full Stack Developer with 7.6+ years of professional experience** building and maintaining SaaS platforms, enterprise applications, HRMS/Payroll systems, LMS platforms, APIs, and business workflow automation.
+I'm a **Senior Full Stack Developer with 8+ years of professional experience** building and maintaining SaaS platforms, enterprise applications, HRMS/Payroll systems, LMS platforms, APIs, and business workflow automation.
 
 My primary expertise is in **PHP/Laravel, Node.js, React.js, MySQL/PostgreSQL, REST APIs, third-party integrations, and cloud-based application delivery**.
 
